@@ -1,0 +1,30 @@
+﻿
+@{
+    Layout = null;
+}
+
+
+@* Bu kısım Traversal-Starter kısmına ait olan bölümdü yeni temaya(Traversal-Liberty) geçtiğimiz için burada düzenleme yaptık. *@
+
+<!doctype html>
+<html lang="zxx">
+
+<!--Head kısmı-->
+@await Html.PartialAsync("~/Views/LayoutPartial/_HeaderPartial.cshtml")
+
+<body>
+    <!--Navbar kısmı-->
+    @await Html.PartialAsync("~/Views/LayoutPartial/_NavbarPartial.cshtml")
+
+    <!-- Buradan kesip aldığımız section ların yerine RenderBody() kullandık ki ana index teki sayfaların RenderBody() nin olduğu kısımda görünmesini sağlayabilelim-->
+    @RenderBody()
+    
+    <!--Footer kısmı-->
+    @await Html.PartialAsync("~/Views/LayoutPartial/_FooterPartial.cshtml")
+
+    <!--Script kısmı-->
+    @await Html.PartialAsync("~/Views/LayoutPartial/_ScriptsPartial.cshtml")
+
+</body>
+
+</html>

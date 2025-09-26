@@ -1,0 +1,14 @@
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\bin\Debug\net8.0\EntityLayer.deps.json
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\bin\Debug\net8.0\EntityLayer.runtimeconfig.json
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\bin\Debug\net8.0\EntityLayer.dll
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\bin\Debug\net8.0\EntityLayer.pdb
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.csproj.AssemblyReference.cache
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.AssemblyInfoInputs.cache
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.AssemblyInfo.cs
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.csproj.CoreCompileInputs.cache
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.dll
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\refint\EntityLayer.dll
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.pdb
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\EntityLayer.genruntimeconfig.cache
+C:\Users\alper\Desktop\Traversal_Reservation_Core_Mini_Project\TraversalCoreProject\EntityLayer\obj\Debug\net8.0\ref\EntityLayer.dll

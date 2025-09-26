@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_UILayout.cshtml";
+}
+
+<h1>Index</h1>
+
+<!--Slider alanı-->
+@await Component.InvokeAsync("_SliderPartial")
+
+<!--Destination kısmı-->
+@await Component.InvokeAsync("_PopularDestinations")
+
+<!--Statistics kısmı-->
+@await Component.InvokeAsync("_Statistics")
+
+<!--Feature kısmı-->
+@await Component.InvokeAsync("_Feature")
+
+<!--SubAbout kısmı -->
+@await Component.InvokeAsync("_SubAbout")
+
+<!--Testimonial kısmı -->
+@await Component.InvokeAsync("_Testimonial")
